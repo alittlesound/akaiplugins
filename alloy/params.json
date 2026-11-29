@@ -1,0 +1,1535 @@
+{
+ "name": "Alloy",
+ "params": [
+  {
+   "key": "bow_timbre",
+   "name": "Bow Timbre",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "flow",
+   "name": "Flow",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "blow_timbre",
+   "name": "Blow Timbre",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "mallet",
+   "name": "Mallet",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "strike_timbre",
+   "name": "Strike Timbre",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "geometry",
+   "name": "Geometry",
+   "min": 0,
+   "max": 100,
+   "default": 25,
+   "dynamic_display": true
+  },
+  {
+   "key": "brightness",
+   "name": "Brightness",
+   "min": 0,
+   "max": 100,
+   "default": 55,
+   "dynamic_display": true
+  },
+  {
+   "key": "damping",
+   "name": "Damping",
+   "min": 0,
+   "max": 100,
+   "default": 60,
+   "dynamic_display": true
+  },
+  {
+   "key": "position",
+   "name": "Position",
+   "min": 0,
+   "max": 100,
+   "default": 30,
+   "dynamic_display": true
+  },
+  {
+   "key": "space",
+   "name": "Space",
+   "min": 0,
+   "max": 100,
+   "default": 55,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_bow_timbre",
+   "name": "Bow Timbre Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_flow",
+   "name": "Flow Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_blow_timbre",
+   "name": "Blow Timbre Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_mallet",
+   "name": "Mallet Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_strike_timbre",
+   "name": "Strike Timbre Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_geometry",
+   "name": "Geometry Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_brightness",
+   "name": "Brightness Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_damping",
+   "name": "Damping Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_position",
+   "name": "Position Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_space",
+   "name": "Space Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "fm",
+   "name": "FM Atten",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "contour",
+   "name": "Contour",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "bow",
+   "name": "Bow",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "blow",
+   "name": "Blow",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "strike",
+   "name": "Strike",
+   "min": 0,
+   "max": 100,
+   "default": 80,
+   "dynamic_display": true
+  },
+  {
+   "key": "coarse",
+   "name": "Coarse",
+   "min": -30,
+   "max": 30,
+   "default": 0,
+   "dynamic_display": true,
+   "display": "int"
+  },
+  {
+   "key": "fine",
+   "name": "Fine",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "strength",
+   "name": "Strength",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "velocity",
+   "name": "Velocity",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "volume",
+   "name": "Volume",
+   "min": -60,
+   "max": 6,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "model",
+   "name": "Resonator",
+   "options": [
+    "Modal",
+    "String",
+    "Sympathetic Strings",
+    "Dark Voice"
+   ],
+   "default": 0
+  },
+  {
+   "key": "newnote",
+   "name": "New Note",
+   "options": [
+    "Strike again",
+    "Slur"
+   ],
+   "default": 0
+  },
+  {
+   "key": "play",
+   "name": "Play",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "momentary": true,
+   "hold_ms": 150,
+   "debounce_ms": 150
+  },
+  {
+   "key": "hold",
+   "name": "Hold",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo1_dest",
+   "name": "LFO 1 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo1_shape",
+   "name": "LFO 1 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo1_mode",
+   "name": "LFO 1 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo1_follow",
+   "name": "LFO 1 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo1_speed",
+   "name": "LFO 1 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo1_amount",
+   "name": "LFO 1 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo2_dest",
+   "name": "LFO 2 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo2_shape",
+   "name": "LFO 2 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo2_mode",
+   "name": "LFO 2 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo2_follow",
+   "name": "LFO 2 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo2_speed",
+   "name": "LFO 2 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo2_amount",
+   "name": "LFO 2 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo3_dest",
+   "name": "LFO 3 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo3_shape",
+   "name": "LFO 3 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo3_mode",
+   "name": "LFO 3 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo3_follow",
+   "name": "LFO 3 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo3_speed",
+   "name": "LFO 3 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo3_amount",
+   "name": "LFO 3 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo4_dest",
+   "name": "LFO 4 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo4_shape",
+   "name": "LFO 4 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo4_mode",
+   "name": "LFO 4 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo4_follow",
+   "name": "LFO 4 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo4_speed",
+   "name": "LFO 4 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo4_amount",
+   "name": "LFO 4 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo5_dest",
+   "name": "LFO 5 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo5_shape",
+   "name": "LFO 5 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo5_mode",
+   "name": "LFO 5 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo5_follow",
+   "name": "LFO 5 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo5_speed",
+   "name": "LFO 5 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo5_amount",
+   "name": "LFO 5 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo6_dest",
+   "name": "LFO 6 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo6_shape",
+   "name": "LFO 6 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo6_mode",
+   "name": "LFO 6 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo6_follow",
+   "name": "LFO 6 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo6_speed",
+   "name": "LFO 6 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo6_amount",
+   "name": "LFO 6 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo7_dest",
+   "name": "LFO 7 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo7_shape",
+   "name": "LFO 7 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo7_mode",
+   "name": "LFO 7 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo7_follow",
+   "name": "LFO 7 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo7_speed",
+   "name": "LFO 7 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo7_amount",
+   "name": "LFO 7 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo8_dest",
+   "name": "LFO 8 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo8_shape",
+   "name": "LFO 8 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo8_mode",
+   "name": "LFO 8 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo8_follow",
+   "name": "LFO 8 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo8_speed",
+   "name": "LFO 8 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo8_amount",
+   "name": "LFO 8 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo9_dest",
+   "name": "LFO 9 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo9_shape",
+   "name": "LFO 9 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo9_mode",
+   "name": "LFO 9 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo9_follow",
+   "name": "LFO 9 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo9_speed",
+   "name": "LFO 9 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo9_amount",
+   "name": "LFO 9 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo10_dest",
+   "name": "LFO 10 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo10_shape",
+   "name": "LFO 10 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo10_mode",
+   "name": "LFO 10 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo10_follow",
+   "name": "LFO 10 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo10_speed",
+   "name": "LFO 10 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo10_amount",
+   "name": "LFO 10 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo11_dest",
+   "name": "LFO 11 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo11_shape",
+   "name": "LFO 11 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo11_mode",
+   "name": "LFO 11 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo11_follow",
+   "name": "LFO 11 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo11_speed",
+   "name": "LFO 11 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo11_amount",
+   "name": "LFO 11 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo12_dest",
+   "name": "LFO 12 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo12_shape",
+   "name": "LFO 12 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo12_mode",
+   "name": "LFO 12 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo12_follow",
+   "name": "LFO 12 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo12_speed",
+   "name": "LFO 12 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo12_amount",
+   "name": "LFO 12 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo13_dest",
+   "name": "LFO 13 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo13_shape",
+   "name": "LFO 13 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo13_mode",
+   "name": "LFO 13 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo13_follow",
+   "name": "LFO 13 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo13_speed",
+   "name": "LFO 13 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo13_amount",
+   "name": "LFO 13 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo14_dest",
+   "name": "LFO 14 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo14_shape",
+   "name": "LFO 14 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo14_mode",
+   "name": "LFO 14 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo14_follow",
+   "name": "LFO 14 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo14_speed",
+   "name": "LFO 14 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo14_amount",
+   "name": "LFO 14 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo15_dest",
+   "name": "LFO 15 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo15_shape",
+   "name": "LFO 15 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo15_mode",
+   "name": "LFO 15 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo15_follow",
+   "name": "LFO 15 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo15_speed",
+   "name": "LFO 15 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo15_amount",
+   "name": "LFO 15 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo16_dest",
+   "name": "LFO 16 Destination",
+   "options": [
+    "None",
+    "FM (Pitch)",
+    "Bow Timbre",
+    "Flow",
+    "Blow Timbre",
+    "Mallet",
+    "Strike Timbre",
+    "Geometry",
+    "Brightness",
+    "Damping",
+    "Position",
+    "Space",
+    "Strength",
+    "Play"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo16_shape",
+   "name": "LFO 16 Shape",
+   "options": [
+    "Sine",
+    "Triangle",
+    "Square",
+    "Saw",
+    "S&H"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo16_mode",
+   "name": "LFO 16 Mode",
+   "options": [
+    "Free",
+    "Sync",
+    "Audio"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo16_follow",
+   "name": "LFO 16 Pitch Follow",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo16_speed",
+   "name": "LFO 16 Speed",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo16_amount",
+   "name": "LFO 16 Amount",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo1_caption",
+   "name": "LFO 1 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo2_caption",
+   "name": "LFO 2 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo3_caption",
+   "name": "LFO 3 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo4_caption",
+   "name": "LFO 4 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo5_caption",
+   "name": "LFO 5 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo6_caption",
+   "name": "LFO 6 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo7_caption",
+   "name": "LFO 7 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo8_caption",
+   "name": "LFO 8 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo9_caption",
+   "name": "LFO 9 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo10_caption",
+   "name": "LFO 10 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo11_caption",
+   "name": "LFO 11 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo12_caption",
+   "name": "LFO 12 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo13_caption",
+   "name": "LFO 13 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo14_caption",
+   "name": "LFO 14 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo15_caption",
+   "name": "LFO 15 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  },
+  {
+   "key": "lfo16_caption",
+   "name": "LFO 16 Speed Mode",
+   "min": 0,
+   "max": 1,
+   "display": "string",
+   "automatable": false
+  }
+ ]
+}

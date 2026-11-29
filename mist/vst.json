@@ -1,0 +1,14 @@
+{
+  "name": "Mist",
+  "vendor": "alittlesound",
+  "uid": "MiSt",
+  "so": "mist.so",
+  "version": 1000,
+  "effect": true,
+  "params": "params.json",
+  "layout": "layout.conf",
+  "art": "html",
+  "skin_post": "tools/skin_art.py",
+  "targets": ["aarch64"],
+  "defines": { "HAS_SONG_POS": 1 }
+}

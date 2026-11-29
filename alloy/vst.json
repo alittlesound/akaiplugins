@@ -1,0 +1,13 @@
+{
+  "name": "Alloy",
+  "vendor": "alittlesound",
+  "uid": "AlOy",
+  "so": "alloy.so",
+  "version": 1000,
+  "params": "params.json",
+  "layout": "layout.conf",
+  "art": "html",
+  "skin_post": "tools/skin_art.py",
+  "targets": ["aarch64"],
+  "defines": { "SAMPLE_ACCURATE": 1, "HAS_SONG_POS": 1 }
+}
