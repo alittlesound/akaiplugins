@@ -1,0 +1,37 @@
+[
+  {
+    "id": "halo",
+    "version": "1.0.0",
+    "device": "MPC Key 37 (Gen2)",
+    "firmware": "3.10.1",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "mist",
+    "version": "1.0.1",
+    "device": "MPC Key 37 (Gen2)",
+    "firmware": "3.10.1",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "alloy",
+    "version": "1.0.0",
+    "device": "MPC Key 37 (Gen2)",
+    "firmware": "3.10.1",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "knots",
+    "version": "1.0.1",
+    "device": "MPC Key 37 (Gen2)",
+    "firmware": "3.10.1",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "droplets",
+    "version": "1.0.0",
+    "device": "MPC Key 37 (Gen2)",
+    "firmware": "3.10.1",
+    "date": "2026-11-29"
+  }
+]
