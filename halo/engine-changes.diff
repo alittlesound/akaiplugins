@@ -45,14 +45,13 @@
      float parameter = model_ == RESONATOR_MODEL_SYMPATHETIC_STRING
          ? patch.structure
          : 2.0f + performance_state.chord;
-+    float string_tonic = performance_state.tonic + performance_state.fm;
-+    float string_note = string_tonic + note_[voice];
-+    // Halo: same pitch limits as in Part::Process.
++    // Halo: same pitch limits as in Part::Process (the sum in the original's order).
++    float string_note =
++        performance_state.tonic + note_[voice] + performance_state.fm;
 +    CONSTRAIN(string_note, -12.0f, 140.0f);
      ComputeSympatheticStringsNotes(
--        performance_state.tonic + performance_state.fm,
+         performance_state.tonic + performance_state.fm,
 -        performance_state.tonic + note_[voice] + performance_state.fm,
-+        string_tonic,
 +        string_note,
          parameter,
          frequencies,

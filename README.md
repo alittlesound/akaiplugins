@@ -32,6 +32,22 @@ Then, inside a plugin's folder:
 
 Parameter order is saved in MPC projects: only ever add parameters at the end (`params.lock`).
 
+## Checked against the original code
+Each plugin's `tests/compare.py` plays the same input through its engine and through Emilie Gillet's unchanged
+code, and requires identical output, sample for sample. Clone that code **beside** this repository at the commits
+below (or set `EURORACK` to it), then, inside a plugin's folder:
+
+    git clone https://github.com/pichenettes/eurorack ../../eurorack
+    git -C ../../eurorack checkout f4cfa7697095a28d292bff758beb51deb49b5a86
+    git clone https://github.com/pichenettes/stmlib ../../eurorack/stmlib
+    git -C ../../eurorack/stmlib checkout e3bd7c9cc00e4364166f9905c0509b6ffd0535ec
+    python3 tests/compare.py
+
+Knots and Droplets drive the original the way its firmware's main loop does (they need `numpy`). Halo, Mist and
+Alloy record every call their engine makes on the DSP and replay it through the original. Where a PC would run a
+line of the original differently from the module's processor, the comparison builds it the module's way; each
+case is explained in that `compare.py`.
+
 ## Credits and licence
 The sound engines are Emilie Gillet's open-source code from https://github.com/pichenettes/eurorack
 (commit `f4cfa7697095a28d292bff758beb51deb49b5a86`, `stmlib` at `e3bd7c9cc00e4364166f9905c0509b6ffd0535ec`), MIT licence. Each plugin folder holds the copy used and
